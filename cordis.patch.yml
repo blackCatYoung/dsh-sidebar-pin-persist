@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-sidebar-pin-persist
+      name: 'dsh-sidebar-pin-persist'

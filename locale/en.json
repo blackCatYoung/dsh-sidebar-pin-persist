@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar pin persistence",
+    "description": "Remembers which left-sidebar panels you unpinned, across page refreshes. Both the hover unpin button and the More menu work as usual; choices are stored locally in the browser and replayed on load. Disabling the plugin restores the stock in-memory behavior.",
+    "detail": "docs/DETAIL.md"
+  }
+}
